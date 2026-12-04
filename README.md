@@ -11,7 +11,7 @@
 <br/>
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Banking-As-A-Service-BAAS?style=flat-square)](https://github.com/ishandutta2007/Awesome-Banking-As-A-Service-BAAS/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Banking-As-A-Service-BAAS?style=flat-square)](https://github.com/ishandutta2007/Awesome-Banking-As-A-Service-BAAS/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Banking-As-A-Service-BAAS?style=flat-square)](https://github.com/ishandutta2007/Awesome-Banking-As-A-Service-BAAS/network/members)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
@@ -155,31 +155,31 @@ Explore the leading open-source **core banking engines**, **double-entry ledgers
 
 ### 🏆 Top Open-Source Repositories (Ranked by Stars)
 
-1. 🚀 **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)
+1. 🚀 **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)
    - High-performance, Rust-based open-source payments switch and orchestration layer with unified APIs for global payment processors, smart routing, and ledgering.
 
-2. 🐯 **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)
+2. 🐯 **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub_Stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)
    - Distributed, strict-serializable financial accounting database purpose-built for mission-critical, high-throughput double-entry ledgering (1M+ TPS).
 
-3. 🏦 **[Apache Fineract (`apache/fineract`)](https://github.com/apache/fineract)** [![GitHub stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)
+3. 🏦 **[Apache Fineract (`apache/fineract`)](https://github.com/apache/fineract)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)
    - Mature, enterprise-grade open-source core banking platform supporting savings accounts, loans, general ledger accounting, and multi-currency operations.
 
-4. 🌐 **[Open Bank Project (`OpenBankProject/OBP-API`)](https://github.com/OpenBankProject/OBP-API)** [![GitHub stars](https://img.shields.io/github/stars/OpenBankProject/OBP-API?style=social&color=white)](https://github.com/OpenBankProject/OBP-API/stargazers)
+4. 🌐 **[Open Bank Project (`OpenBankProject/OBP-API`)](https://github.com/OpenBankProject/OBP-API)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenBankProject/OBP-API?style=social&color=white)](https://github.com/OpenBankProject/OBP-API/stargazers)
    - Open-source Open Banking API gateway and PSD2/XS2A compliance layer enabling banks to expose standardized REST APIs for accounts, payments, and KYC.
 
-5. 📒 **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)
+5. 📒 **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)
    - Programmable, immutable double-entry financial ledger with Numscript DSL for modeling complex multi-party money movement, FBO splits, and reconciliation.
 
-6. 💳 **[jPOS (`jpos/jPOS`)](https://github.com/jpos/jPOS)** [![GitHub stars](https://img.shields.io/github/stars/jpos/jPOS?style=social&color=white)](https://github.com/jpos/jPOS/stargazers)
+6. 💳 **[jPOS (`jpos/jPOS`)](https://github.com/jpos/jPOS)** [![GitHub_Stars](https://img.shields.io/github/stars/jpos/jPOS?style=social&color=white)](https://github.com/jpos/jPOS/stargazers)
    - Battle-tested Java framework for building `ISO 8583` card issuing, acquiring, and ATM/POS switching infrastructure.
 
-7. 🧱 **[Blnk (`blnkfinance/blnk`)](https://github.com/blnkfinance/blnk)** [![GitHub stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)
+7. 🧱 **[Blnk (`blnkfinance/blnk`)](https://github.com/blnkfinance/blnk)** [![GitHub_Stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)
    - Lightweight, developer-friendly open-source ledger built in Go for fintechs and BaaS platforms to track balances, holds, and multi-currency transactions.
 
-8. 💸 **[Moov ACH (`moov-io/ach`)](https://github.com/moov-io/ach)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers)
+8. 💸 **[Moov ACH (`moov-io/ach`)](https://github.com/moov-io/ach)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers)
    - Production-grade Go library and HTTP server for reading, writing, and validating NACHA ACH files for US bank-to-bank transfers.
 
-9. 🌍 **[Mojaloop (`mojaloop/mojaloop`)](https://github.com/mojaloop/mojaloop)** [![GitHub stars](https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white)](https://github.com/mojaloop/mojaloop/stargazers)
+9. 🌍 **[Mojaloop (`mojaloop/mojaloop`)](https://github.com/mojaloop/mojaloop)** [![GitHub_Stars](https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white)](https://github.com/mojaloop/mojaloop/stargazers)
    - Open-source real-time payment interoperability hub designed to connect digital financial service providers, banks, and mobile money operators.
 
 ---
